@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: CollegeManagementSystem
+
+#  profiles:
+#    active: dev
+
+  datasource:
+    url: jdbc:mysql://database-2.cno6yekucrss.ap-south-1.rds.amazonaws.com:3306/college
+    username: admin
+    password: admin1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+#or run
+#  .\mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=dev"
